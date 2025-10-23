@@ -1,4 +1,4 @@
-{% load bulma_utils %}
+{% load bulma_utils blog_tags %}
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -88,6 +88,11 @@
                         {% block content %}{% endblock %}
                     </div>
                     <div class="column is-3">
+                        <div class="block content has-text-centered">
+                            <h6 class="title is-6">
+                                This site home to <strong>{% total_posts %}</strong> publications!
+                            </h6>
+                        </div>
                         <div class="block">
                             {% block sidenav %}{% endblock %}
                         </div>
