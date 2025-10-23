@@ -15,7 +15,7 @@
         <div class="block">
             <div class="card">
                 <div class="card-header">
-                    <a href="{% url 'blog:post_detail' post.id %}">
+                    <a href="{{ post.get_absolute_url }}">
                         <p class="card-header-title">{{ post.title }}</p>
                         <p class="heading has-text-weight-light is-italic mt-2 mr-2">
                             Published {{ post.publish }} by <strong>@{{ post.author.username }}</strong>
